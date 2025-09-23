@@ -1,0 +1,20 @@
+RELATÓRIO DE ANÁLISE - FIFO vs SSTF
+==================================================
+
+Número total de requisições: 757
+Operações FIFO processadas: 757
+Operações SSTF processadas: 757
+Distância total FIFO: 496,781,352 setores
+Distância total SSTF: 17,355,080 setores
+Economia com SSTF: 479,426,272 setores
+Percentual de melhoria: 96.51%
+
+ESTATÍSTICAS FIFO:
+  Distância média por operação: 656250.13
+  Distância máxima: 2034808
+  Distância mínima: 3576
+
+ESTATÍSTICAS SSTF:
+  Distância média por operação: 22926.13
+  Distância máxima: 1247320
+  Distância mínima: 16
